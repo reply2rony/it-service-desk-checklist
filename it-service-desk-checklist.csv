@@ -1,0 +1,11 @@
+category,check_item,when,owner_sample,status
+Opening,Check overnight alerts and failed jobs,Start of day,Duty support,Pending
+Opening,Confirm ticketing system and phone queue are working,Start of day,Duty support,Pending
+Intake,Log every request as a ticket with requester and impact,All day,Service desk,Pending
+Intake,Acknowledge new tickets within the agreed response target,All day,Service desk,Pending
+Triage,Set priority by impact and urgency,All day,Service desk,Pending
+Triage,Assign tickets to the right resolver group,All day,Service desk lead,Pending
+Escalation,Escalate breaching or blocked tickets with notes,All day,Service desk lead,Pending
+Communication,Update requesters on long-running tickets,Daily,Ticket owner,Pending
+Closing,Review open P1/P2 tickets before end of day,End of day,Duty support,Pending
+Closing,Write handover notes for the next shift,End of day,Duty support,Pending
